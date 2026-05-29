@@ -1,0 +1,66 @@
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0;
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-5);
+}
+
+.timeline__item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: 0 var(--space-3) 0 0;
+}
+
+.timeline__year {
+  font-family: var(--font-mono);
+  font-size: var(--text-lg);
+  color: var(--color-accent);
+  letter-spacing: 0.01em;
+}
+
+.timeline__dot {
+  position: relative;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+/* línea horizontal que conecta los puntos */
+.timeline__dot::after {
+  content: '';
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  width: calc(100% + var(--space-3));
+  height: 1px;
+  background: var(--color-border-strong);
+}
+.timeline__item:last-child .timeline__dot::after { display: none; }
+
+.timeline__title {
+  font-family: var(--font-serif);
+  font-size: var(--text-base);
+  font-weight: var(--font-regular);
+  line-height: var(--leading-snug);
+  color: var(--color-text);
+}
+
+.timeline__text {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: var(--leading-snug);
+}
+
+@media (max-width: 900px) {
+  .timeline { grid-template-columns: 1fr 1fr 1fr; gap: var(--space-4) var(--space-3); }
+  .timeline__dot::after { display: none; }
+}
+@media (max-width: 560px) {
+  .timeline { grid-template-columns: 1fr 1fr; }
+}

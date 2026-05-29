@@ -1,0 +1,145 @@
+:root {
+  /* Paleta minimalista: off-white + tinta oscura + un solo acento sobrio */
+  --color-bg: #fbfaf7;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f3f1ec;
+  --color-text: #1b201f;
+  --color-text-muted: #6b7470;
+  --color-border: #e6e2d8;
+  --color-border-strong: #cfc9bb;
+
+  --color-primary: #1f3d3a;
+  --color-primary-soft: #2d5b56;
+  --color-accent: #8a6a2f;
+  --color-accent-soft: #c9b787;
+  --color-danger: #94402f;
+
+  /* Escala de series (silenciada) */
+  --color-series-1: #1f3d3a;
+  --color-series-2: #8a6a2f;
+  --color-series-3: #6b7470;
+  --color-series-4: #b0a994;
+
+  /* Tipografía */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Georgia', 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+
+  --text-xs: 0.8rem;
+  --text-sm: 0.94rem;
+  --text-base: 1.06rem;
+  --text-lg: 1.2rem;
+  --text-xl: 1.45rem;
+  --text-2xl: 1.85rem;
+  --text-3xl: 2.4rem;
+  --text-4xl: 3.15rem;
+  --text-5xl: 4.1rem;
+  --text-6xl: 5.1rem;
+
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.4;
+  --leading-normal: 1.6;
+
+  --tracking-tight: 0;
+  --tracking-wide: 0.06em;
+
+  /* Espaciado */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Bordes / sombras (mínimas) */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: 0 12px 32px rgba(27, 32, 31, 0.06);
+
+  --content-max-width: 1180px;
+  --slide-inline-pad: clamp(24px, 4vw, 72px);
+  --slide-block-pad: clamp(20px, 3.5vh, 48px);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (min-width: 1440px) {
+  :root {
+    --content-max-width: 1420px;
+    --slide-inline-pad: clamp(64px, 5vw, 112px);
+  }
+}
+
+@media (min-width: 1800px) {
+  :root {
+    --content-max-width: 1620px;
+    --slide-inline-pad: clamp(80px, 6vw, 148px);
+    --text-base: 1.18rem;
+    --text-lg: 1.38rem;
+    --text-xl: 1.7rem;
+    --text-2xl: 2.15rem;
+    --text-3xl: 2.95rem;
+    --text-4xl: 3.85rem;
+    --text-5xl: 5rem;
+    --text-6xl: 6.25rem;
+  }
+}
+
+@media (max-height: 860px) and (min-width: 900px) {
+  :root {
+    --text-xs: 0.78rem;
+    --text-sm: 0.92rem;
+    --text-base: 1.02rem;
+    --text-lg: 1.14rem;
+    --text-xl: 1.34rem;
+    --text-2xl: 1.65rem;
+    --text-3xl: 2.05rem;
+    --text-4xl: 2.65rem;
+    --text-5xl: 3.3rem;
+    --text-6xl: 4rem;
+    --space-4: 12px;
+    --space-5: 15px;
+    --space-6: 18px;
+    --space-7: 21px;
+    --space-8: 24px;
+    --space-10: 28px;
+    --space-12: 36px;
+    --slide-block-pad: 16px;
+  }
+}
+
+@media (max-width: 1180px) {
+  :root {
+    --content-max-width: 1040px;
+    --slide-inline-pad: clamp(24px, 4.5vw, 48px);
+  }
+}
+
+@media (max-width: 760px) {
+  :root {
+    --text-xs: 0.8rem;
+    --text-sm: 0.92rem;
+    --text-base: 1rem;
+    --text-lg: 1.16rem;
+    --text-xl: 1.34rem;
+    --text-2xl: 1.58rem;
+    --text-3xl: 1.95rem;
+    --text-4xl: 2.35rem;
+    --text-5xl: 2.75rem;
+    --text-6xl: 3.2rem;
+    --slide-inline-pad: 16px;
+    --slide-block-pad: 24px;
+  }
+}

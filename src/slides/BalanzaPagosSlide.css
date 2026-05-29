@@ -1,0 +1,97 @@
+.bop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-5);
+}
+
+.bop__root {
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  color: #fff;
+  background: var(--color-primary);
+  padding: var(--space-2) var(--space-6);
+  border-radius: var(--radius-md);
+  position: relative;
+}
+/* línea que baja del root hacia las ramas */
+.bop__root::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: calc(-1 * var(--space-5));
+  width: 1px;
+  height: var(--space-5);
+  background: var(--color-border-strong);
+}
+
+.bop__branches {
+  margin-top: var(--space-5);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  width: 100%;
+}
+
+.bop__branch {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-primary);
+  border-radius: var(--radius-md);
+}
+.bop__branch--alt {
+  border-top-color: var(--color-accent);
+}
+
+.bop__branch-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.bop__branch-name {
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  color: var(--color-text);
+}
+.bop__branch-sub {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  letter-spacing: 0.01em;
+}
+
+.bop__items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.bop__items li {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: var(--leading-snug);
+  padding-left: var(--space-4);
+  position: relative;
+}
+.bop__items li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--color-border-strong);
+}
+.bop__items li strong { color: var(--color-text); font-weight: var(--font-semibold); }
+
+@media (max-width: 820px) {
+  .bop__branches { grid-template-columns: 1fr; }
+}
