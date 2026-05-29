@@ -1,0 +1,77 @@
+.bpc-viz__title {
+  font-size: var(--text-sm);
+  color: var(--color-text);
+  line-height: var(--leading-snug);
+  margin: 0;
+}
+
+.bpc-viz__zero {
+  stroke: var(--color-border-strong);
+  stroke-width: 1.5;
+}
+
+.bpc-viz__bar {
+  transition: opacity 160ms var(--ease-out);
+  opacity: 0.55;
+}
+.bpc-viz__bar[data-kind='pos'] { fill: var(--color-primary); }
+.bpc-viz__bar[data-kind='neg'] { fill: var(--color-danger); }
+.bpc-viz__bar[data-kind='total'] { fill: var(--color-accent); opacity: 0.85; }
+.bpc-viz__bar[data-active='true'] { opacity: 1; }
+.bpc-viz__bar:hover { opacity: 0.9; }
+
+.bpc-viz__cat {
+  fill: var(--color-text-muted);
+  font-size: 12px;
+  font-family: var(--font-sans);
+}
+.bpc-viz__cat[data-kind='total'] {
+  fill: var(--color-text);
+  font-weight: var(--font-semibold);
+}
+
+.bpc-viz__val {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: var(--font-semibold);
+}
+.bpc-viz__val[data-kind='pos'] { fill: var(--color-primary); }
+.bpc-viz__val[data-kind='neg'] { fill: var(--color-danger); }
+.bpc-viz__val[data-kind='total'] { fill: var(--color-accent); }
+
+.bpc-viz__detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 3px solid var(--color-primary);
+  border-radius: var(--radius-md);
+}
+
+.bpc-viz__detail-num {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+.bpc-viz__detail-label {
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  color: var(--color-text);
+}
+.bpc-viz__detail-val {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+}
+.bpc-viz__detail-val.is-pos { color: var(--color-primary); }
+.bpc-viz__detail-val.is-neg { color: var(--color-danger); }
+
+.bpc-viz__detail-note {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: var(--leading-snug);
+}

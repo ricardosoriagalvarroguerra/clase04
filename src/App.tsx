@@ -8,6 +8,7 @@ import { GlosarioSlide } from '@/slides/GlosarioSlide'
 import { ConceptoSlide } from '@/slides/ConceptoSlide'
 import { ComercioSlide } from '@/slides/ComercioSlide'
 import { BalanzaPagosSlide } from '@/slides/BalanzaPagosSlide'
+import { BalanzaPagosEjemploSlide } from '@/slides/BalanzaPagosEjemploSlide'
 import { BalanzaComercialSlide } from '@/slides/BalanzaComercialSlide'
 import { ComposicionSlide } from '@/slides/ComposicionSlide'
 import { TerminosIntercambioSlide } from '@/slides/TerminosIntercambioSlide'
@@ -39,6 +40,7 @@ const slides: SlideDef[] = [
   { id: 'concepto', render: () => <ConceptoSlide /> },
   { id: 'comercio', render: () => <ComercioSlide /> },
   { id: 'balanza-pagos', render: (isActive) => <BalanzaPagosSlide isActive={isActive} /> },
+  { id: 'balanza-pagos-ejemplo', render: (isActive) => <BalanzaPagosEjemploSlide isActive={isActive} /> },
   { id: 'balanza-comercial', render: (isActive) => <BalanzaComercialSlide isActive={isActive} /> },
   { id: 'composicion', render: (isActive) => <ComposicionSlide isActive={isActive} /> },
   { id: 'terminos-intercambio', render: () => <TerminosIntercambioSlide /> },
